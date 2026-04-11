@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Backend+Developer;Machine+Learning+Enthusiast;Finance+%2B+Tech+Explorer" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Software\+Developer;Machine+Learning+Enthusiast;Finance+%2B+Tech+Explorer" />
 </p>
 
 # Hi, I'm Akarsh 👋
