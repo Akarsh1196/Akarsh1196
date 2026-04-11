@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Software Developer;Machine+Learning+Enthusiast;Finance+%2B+Tech+Explorer" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Software%20Developer;Machine%20Learning%20Enthusiast;Finance%20%2B%20Tech%20Explorer" />
 </p>
 
 # Hi, I'm Akarsh 👋
@@ -17,9 +17,3 @@
 🚀 Currently, I’m exploring **Machine Learning and Backend Development**, while also strengthening my foundation in **Data Structures & Algorithms**.
 
 🧠 I believe in continuous learning, writing clean code, and understanding concepts deeply rather than just implementing them.
-
----
-
-## 📈 GitHub Stats
-
-(we'll add this later)
