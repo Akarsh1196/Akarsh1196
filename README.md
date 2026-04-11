@@ -1,11 +1,19 @@
-Hi, I'm Akarsh 👋
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=600&lines=Backend+Developer;Machine+Learning+Enthusiast;Finance+%2B+Tech+Explorer" />
+</p>
 
-I started my journey with coding out of curiosity, but quickly realized I enjoy solving problems more than anything else. What keeps me hooked is the process—breaking down a problem, thinking through edge cases, and finally building something that actually works in the real world.
+# Hi, I'm Akarsh 👋
 
-💻 I primarily work with Java and enjoy backend development, where logic, structure, and system design come together. I like building applications that are not just functional, but also clean and scalable.
+💻 I’m a passionate developer who enjoys building real-world applications and solving complex problems through code. My primary focus is on Java and backend development, where I love working on logic, system design, and scalable solutions.
 
-📊 Alongside development, I’m deeply interested in the intersection of Finance and Technology. I’m fascinated by how software can influence financial systems, trading, and real-world decision making.
+📊 I have a strong interest in the intersection of **Finance and Technology**, and I’m always curious about how software can be used to solve real-world financial problems.
 
-🚀 Currently, I’m exploring Machine Learning and Backend Development, while also strengthening my foundation in Data Structures & Algorithms to become a more well-rounded developer.
+🚀 Currently, I’m exploring **Machine Learning and Backend Development**, while also strengthening my foundation in **Data Structures & Algorithms**.
 
-🧠 I focus on understanding concepts from the ground up rather than just implementing solutions. For me, growth comes from consistency, curiosity, and continuously pushing beyond my comfort zone.
+🧠 I believe in continuous learning, writing clean code, and understanding concepts deeply rather than just implementing them.
+
+---
+
+## 📈 GitHub Stats
+
+(we'll add this later)
