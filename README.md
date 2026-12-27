@@ -32,14 +32,7 @@ rules:
 
 ## `03` · Tool registry
 
-```yaml
-languages: [Python, Java, TypeScript, JavaScript]
-agents:    [MCP, CrewAI, LangGraph, RAG, Gemini]
-backend:   [FastAPI, Spring Boot, Node.js]
-frontend:  [Next.js, React, Tailwind]
-data:      [SQLite, ChromaDB, Pinecone, Supabase]
-ops:       [Docker, GitHub Actions]
-```
+<img src="assets/orbit.svg" width="100%" alt="Languages: Python, Java, TypeScript, JavaScript. Agents: MCP, CrewAI, LangGraph, RAG, Gemini. Backend: FastAPI, Spring Boot, Node.js. Frontend: Next.js, React, Tailwind. Data: SQLite, ChromaDB, Pinecone, Supabase. Ops: Docker, GitHub Actions." />
 
 <details>
 <summary><b>More builds</b></summary>
